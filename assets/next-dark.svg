@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="170" viewBox="0 0 490 170">
+<rect width="490" height="170" rx="14" fill="#161b22"/>
+<rect x="1" y="1" width="488" height="168" rx="14" fill="none" stroke="#30363d"/>
+<g transform="translate(28,28) scale(0.85)"><g fill="none" stroke="#ff7a45" stroke-width="5" stroke-linecap="round">
+<circle cx="65" cy="65" r="50" stroke-dasharray="8 10"/><path d="M65 40 V90 M40 65 H90"/></g></g>
+<text x="160" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#e6edf3">Tu app B2B2C</text>
+<text x="160" y="110" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">¿La construimos juntos?</text>
+</svg>

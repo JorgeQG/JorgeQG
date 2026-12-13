@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
+<rect width="1000" height="200" rx="16" fill="#f6f8fa"/>
+<rect x="1" y="1" width="998" height="198" rx="16" fill="none" stroke="#d0d7de"/>
+<rect x="0" y="0" width="8" height="200" rx="4" fill="#e8590c"/>
+<g transform="translate(60,40)"><g fill="none" stroke="#e8590c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 70 C5 70 5 30 35 35 C40 5 90 5 95 35 C125 30 125 70 100 70 Z"/>
+<path d="M35 70 V115 H95 V70"/><path d="M50 95 H80"/></g></g>
+<text x="260" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#1f2328">Eatopía</text>
+<text x="960" y="58" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e8590c" letter-spacing="1.5">EN PRODUCCIÓN · eatopia.cl</text>
+<text x="260" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" fill="#57606a">Marketplace B2B2C de chefs a domicilio y catering corporativo.</text>
+<text x="260" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" fill="#57606a">Tres portales: clientes, chefs y admin · PWA instalable.</text>
+<rect x="260" y="140" width="104" height="28" rx="14" fill="none" stroke="#d0d7de"/><text x="312" y="159" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#57606a">Marketplace</text><rect x="374.2" y="140" width="129" height="28" rx="14" fill="none" stroke="#d0d7de"/><text x="439" y="159" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#57606a">Pagos en línea</text><rect x="513.0" y="140" width="129" height="28" rx="14" fill="none" stroke="#d0d7de"/><text x="577" y="159" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#57606a">App instalable</text><rect x="651.8" y="140" width="96" height="28" rx="14" fill="none" stroke="#d0d7de"/><text x="700" y="159" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#57606a">Todo Chile</text>
+</svg>
