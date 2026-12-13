@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Jorge Quezada, desarrollador full-stack">
+<style>.d{stroke-dasharray:6 8;animation:m 6s linear infinite}@keyframes m{to{stroke-dashoffset:-140}}@media (prefers-reduced-motion:reduce){.d{animation:none}}</style>
+<rect x="1" y="1" width="1198" height="278" rx="18" fill="#ffffff" stroke="#d0d7de"/>
+<text x="62" y="126" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="68" font-weight="800" fill="#1f2328">Jorge Quezada</text>
+<text x="65" y="174" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="26" fill="#57606a">Desarrollador full-stack · Santiago, Chile</text>
+<text x="65" y="216" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#c2410c">Apps a medida B2B2C y de economía colaborativa</text>
+<path class="d" d="M860 80 L980 140 L1100 80 M980 140 V215" fill="none" stroke="#57606a" stroke-width="1.6"/>
+<circle cx="860" cy="80" r="32" fill="#ffffff" stroke="#d9480f" stroke-width="2"/><text x="860" y="85" text-anchor="middle" font-family="SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14" fill="#1f2328">B2B</text><circle cx="1100" cy="80" r="32" fill="#ffffff" stroke="#d9480f" stroke-width="2"/><text x="1100" y="85" text-anchor="middle" font-family="SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14" fill="#1f2328">B2C</text><circle cx="980" cy="222" r="32" fill="#ffffff" stroke="#d9480f" stroke-width="2"/><text x="980" y="227" text-anchor="middle" font-family="SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="14" fill="#1f2328">PRO</text>
+<rect x="935" y="112" width="90" height="50" rx="10" fill="#c2410c"/><text x="980" y="143" text-anchor="middle" font-family="SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" fill="#ffffff">APP</text>
+</svg>

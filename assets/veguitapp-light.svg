@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" role="img" aria-label="Veguitapp: Frutas y verduras de La Vega a tu casa. En desarrollo.">
+<rect x="1" y="1" width="408" height="148" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<g transform="translate(24,35)" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 36H72L64 70H16ZM24 36L34 14M56 36L46 14M30 46V60M40 46V60M50 46V60"/></g>
+<text x="128" y="48" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1f2328">Veguitapp</text>
+<text x="128" y="76" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="16" fill="#57606a">Frutas y verduras de</text><text x="128" y="97" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="16" fill="#57606a">La Vega a tu casa.</text>
+<text x="128" y="126" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#c2410c">En desarrollo</text></svg>

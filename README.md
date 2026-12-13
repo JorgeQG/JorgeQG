@@ -1,9 +1,40 @@
-- 👋 Hi, I’m @JorgeQG
-- 👀 I’m interested in developing intuitive and modern Front end designs
-- 🌱 I’m currently learning coding at Henry
-- 📫 Reach me at jquezadag1@gmail.com or +56990156572
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img alt="Jorge Quezada, desarrollador full-stack en Santiago de Chile" src="assets/hero-dark.svg" width="100%"></picture>
+</p>
 
-<!---
-JorgeQG/JorgeQG is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <a href="https://www.linkedin.com/in/jjmqg/"><img src="https://img.shields.io/badge/LinkedIn-jjmqg-0A66C2?style=for-the-badge" alt="LinkedIn: jjmqg"></a>
+  <a href="https://www.instagram.com/jorgeq.g/"><img src="https://img.shields.io/badge/Instagram-jorgeq.g-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: jorgeq.g"></a>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="40" height="40" alt=""><br><sub><b>Next.js</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="40" height="40" alt=""><br><sub><b>React</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="40" height="40" alt=""><br><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="40" height="40" alt=""><br><sub><b>Tailwind</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40" height="40" alt=""><br><sub><b>Node.js</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="40" height="40" alt=""><br><sub><b>Supabase</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="40" height="40" alt=""><br><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="40" height="40" alt=""><br><sub><b>Vercel</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=pnpm&theme=dark" width="40" height="40" alt=""><br><sub><b>pnpm</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=vitest&theme=dark" width="40" height="40" alt=""><br><sub><b>Vitest</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" height="40" alt=""><br><sub><b>Git</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="40" height="40" alt=""><br><sub><b>GitHub</b></sub></td>
+  </tr>
+</table>
+
+Desarrollo apps a medida B2B2C y de economía colaborativa: plataformas que conectan a empresas, clientes y proveedores, con reservas, pagos y paneles de administración. Soy autodidacta y trabajo el producto completo, desde la base de datos hasta la interfaz.
+
+## Proyectos
+
+<p align="center">
+  <a href="https://www.eatopia.cl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eatopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/eatopia-light.svg"><img alt="Eatopía: Marketplace de chefs a domicilio y catering. En producción." src="assets/eatopia-dark.svg" width="410"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/glamtopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/glamtopia-light.svg"><img alt="Glamtopía: Maquillaje, peinado y uñas a domicilio. En desarrollo." src="assets/glamtopia-dark.svg" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profetopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profetopia-light.svg"><img alt="Profetopía: Clases particulares con profesores titulados. En desarrollo." src="assets/profetopia-dark.svg" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/veguitapp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/veguitapp-light.svg"><img alt="Veguitapp: Frutas y verduras de La Vega a tu casa. En desarrollo." src="assets/veguitapp-dark.svg" width="410"></picture>
+</p>
+
+## Contacto
+
+¿Tienes una idea para una app o un marketplace? Escríbeme por [LinkedIn](https://www.linkedin.com/in/jjmqg/).
