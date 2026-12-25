@@ -29,10 +29,11 @@ Desarrollo apps a medida B2B2C y de economía colaborativa: plataformas que cone
 ## Proyectos
 
 <p align="center">
-  <a href="https://www.eatopia.cl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eatopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/eatopia-light.svg"><img alt="Eatopía: Marketplace de chefs a domicilio y catering. En producción." src="assets/eatopia-dark.svg" width="410"></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/glamtopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/glamtopia-light.svg"><img alt="Glamtopía: Maquillaje, peinado y uñas a domicilio. En desarrollo." src="assets/glamtopia-dark.svg" width="410"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profetopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profetopia-light.svg"><img alt="Profetopía: Clases particulares con profesores titulados. En desarrollo." src="assets/profetopia-dark.svg" width="410"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/veguitapp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/veguitapp-light.svg"><img alt="Veguitapp: Frutas y verduras de La Vega a tu casa. En desarrollo." src="assets/veguitapp-dark.svg" width="410"></picture>
+  <a href="https://www.eatopia.cl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eatopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/eatopia-light.svg"><img alt="Eatopía: Marketplace de chefs a domicilio. En producción." src="assets/eatopia-dark.svg" width="410"></picture></a>
+  <a href="https://www.coolinary.cl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coolinary-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/coolinary-light.svg"><img alt="Coolinary: Banquetería para matrimonios, empresas y eventos. En producción." src="assets/coolinary-dark.svg" width="410"></picture></a>
+  <a href="https://glamtopia-cl.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glamtopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/glamtopia-light.svg"><img alt="Glamtopía: Maquillaje, peinado y uñas a domicilio. En desarrollo." src="assets/glamtopia-dark.svg" width="410"></picture></a>
+  <a href="https://profetopia-pruebas.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profetopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profetopia-light.svg"><img alt="Profetopía: Clases particulares con profesores titulados. En desarrollo." src="assets/profetopia-dark.svg" width="410"></picture></a>
+  <a href="https://veguitapp-pruebas.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/veguitapp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/veguitapp-light.svg"><img alt="Veguitapp: Frutas y verduras de La Vega a tu casa. En desarrollo." src="assets/veguitapp-dark.svg" width="410"></picture></a>
 </p>
 
 ## Contacto

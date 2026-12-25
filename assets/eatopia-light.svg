@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" role="img" aria-label="Eatopía: Marketplace de chefs a domicilio y catering. En producción.">
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" role="img" aria-label="Eatopía: Marketplace de chefs a domicilio. En producción.">
 <rect x="1" y="1" width="408" height="148" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <g transform="translate(24,35)" fill="none" stroke="#c2410c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 42C2 42 2 18 21 21C24 3 54 3 57 21C76 18 76 42 60 42Z"/><path d="M21 42V69H57V42M30 57H48"/></g>
 <text x="128" y="48" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#1f2328">Eatopía</text>
-<text x="128" y="76" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="16" fill="#57606a">Marketplace de chefs a</text><text x="128" y="97" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="16" fill="#57606a">domicilio y catering.</text>
+<text x="128" y="76" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="16" fill="#57606a">Marketplace de chefs</text><text x="128" y="97" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="16" fill="#57606a">a domicilio.</text>
 <text x="128" y="126" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#c2410c">En producción</text></svg>
