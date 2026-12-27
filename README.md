@@ -34,6 +34,7 @@ Desarrollo apps a medida B2B2C y de economía colaborativa: plataformas que cone
   <a href="https://glamtopia-cl.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glamtopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/glamtopia-light.svg"><img alt="Glamtopía: Maquillaje, peinado y uñas a domicilio. En desarrollo." src="assets/glamtopia-dark.svg" width="410"></picture></a>
   <a href="https://profetopia-pruebas.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profetopia-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/profetopia-light.svg"><img alt="Profetopía: Clases particulares con profesores titulados. En desarrollo." src="assets/profetopia-dark.svg" width="410"></picture></a>
   <a href="https://veguitapp-pruebas.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/veguitapp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/veguitapp-light.svg"><img alt="Veguitapp: Frutas y verduras de La Vega a tu casa. En desarrollo." src="assets/veguitapp-dark.svg" width="410"></picture></a>
+  <a href="https://easydealer.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/easydealer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/easydealer-light.svg"><img alt="EasyDealer: Sitios web autoadministrables para automotoras. En desarrollo." src="assets/easydealer-dark.svg" width="410"></picture></a>
 </p>
 
 ## Contacto
