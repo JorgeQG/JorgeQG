@@ -24,7 +24,7 @@
   </tr>
 </table>
 
-Desarrollo apps a medida B2B2C y de economía colaborativa: plataformas que conectan a empresas, clientes y proveedores, con reservas, pagos y paneles de administración. Soy autodidacta y trabajo el producto completo, desde la base de datos hasta la interfaz.
+Desarrollo aplicaciones y sitios web a medida: marketplaces, plataformas con reservas y pagos, software por suscripción para empresas y sitios que cada negocio administra por su cuenta. Soy autodidacta y trabajo el producto completo, desde la base de datos hasta la interfaz.
 
 ## Proyectos
 
@@ -39,4 +39,4 @@ Desarrollo apps a medida B2B2C y de economía colaborativa: plataformas que cone
 
 ## Contacto
 
-¿Tienes una idea para una app o un marketplace? Escríbeme por [LinkedIn](https://www.linkedin.com/in/jjmqg/).
+¿Necesitas una app, una plataforma o un sitio web? Escríbeme por [LinkedIn](https://www.linkedin.com/in/jjmqg/).
