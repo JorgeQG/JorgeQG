@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jjmqg/"><img src="https://img.shields.io/badge/LinkedIn-jjmqg-0A66C2?style=for-the-badge" alt="LinkedIn: jjmqg"></a>
   <a href="https://www.instagram.com/jorgeq.g/"><img src="https://img.shields.io/badge/Instagram-jorgeq.g-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: jorgeq.g"></a>
+  <a href="mailto:jquezadag1@gmail.com"><img src="https://img.shields.io/badge/Correo-jquezadag1%40gmail.com-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo: jquezadag1@gmail.com"></a>
 </p>
 
 <table align="center">
@@ -53,4 +54,8 @@ Desarrollo aplicaciones y sitios web a medida: marketplaces, plataformas con res
 
 ## Contacto
 
-¿Necesitas una app, una plataforma o un sitio web? Escríbeme por [LinkedIn](https://www.linkedin.com/in/jjmqg/).
+¿Necesitas una app, una plataforma o un sitio web? Escríbeme por donde te acomode:
+
+- **Correo:** [jquezadag1@gmail.com](mailto:jquezadag1@gmail.com)
+- **LinkedIn:** [jjmqg](https://www.linkedin.com/in/jjmqg/)
+- **Instagram:** [@jorgeq.g](https://www.instagram.com/jorgeq.g/)
