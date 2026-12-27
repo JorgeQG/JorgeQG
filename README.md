@@ -22,6 +22,20 @@
     <td align="center" width="72"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" height="40" alt=""><br><sub><b>Git</b></sub></td>
     <td align="center" width="72"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="40" height="40" alt=""><br><sub><b>GitHub</b></sub></td>
   </tr>
+  <tr>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="40" height="40" alt=""><br><sub><b>Python</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="40" height="40" alt=""><br><sub><b>HTML</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="40" height="40" alt=""><br><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="40" height="40" alt=""><br><sub><b>CSS</b></sub></td>
+    <td align="center" width="72"><img src="assets/logo-drizzle.svg" width="40" height="40" alt=""><br><sub><b>Drizzle</b></sub></td>
+    <td align="center" width="72"><img src="assets/logo-turborepo.svg" width="40" height="40" alt=""><br><sub><b>Turborepo</b></sub></td>
+    <td align="center" width="72"><img src="assets/logo-mercadopago.svg" width="40" height="40" alt=""><br><sub><b>MP</b></sub></td>
+    <td align="center" width="72"><img src="assets/logo-resend.svg" width="40" height="40" alt=""><br><sub><b>Resend</b></sub></td>
+    <td align="center" width="72"><img src="assets/logo-zod.svg" width="40" height="40" alt=""><br><sub><b>Zod</b></sub></td>
+    <td align="center" width="72"><img src="assets/logo-neon.svg" width="40" height="40" alt=""><br><sub><b>Neon</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=sentry&theme=dark" width="40" height="40" alt=""><br><sub><b>Sentry</b></sub></td>
+    <td align="center" width="72"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="40" height="40" alt=""><br><sub><b>Actions</b></sub></td>
+  </tr>
 </table>
 
 Desarrollo aplicaciones y sitios web a medida: marketplaces, plataformas con reservas y pagos, software por suscripción para empresas y sitios que cada negocio administra por su cuenta. Soy autodidacta y trabajo el producto completo, desde la base de datos hasta la interfaz.
